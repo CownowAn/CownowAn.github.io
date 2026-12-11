@@ -27,5 +27,5 @@ tags:
 - Efficiency
 links:
 - name: Paper
-  url: https://drive.google.com/file/d/1_18IMz54kO2__hwpWgI1ht2GlIZBVcGq/view?usp=drive_link
+  url: https://arxiv.org/abs/2612.15996
 ---
