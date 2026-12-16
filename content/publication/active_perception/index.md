@@ -17,5 +17,5 @@ tags:
 - Perception
 links:
 - name: Paper
-  url: https://drive.google.com/file/d/1_u4qqOyclGplfT1gIeChQyUOykYSWEqf/view?usp=sharing
+  url: https://arxiv.org/abs/2612.20083
 ---
